@@ -1,0 +1,16 @@
+title: Telegram Signal Channels Guide
+description: How to check, compare and safely use Telegram trading signal channels for forex, gold and crypto.
+url: https://targetgroup1.github.io
+baseurl: /telegram-signal-channels-guide
+lang: en-GB
+author: Dani Diemzy
+theme: minima
+permalink: /:year/:month/:day/:title/
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+minima:
+  date_format: "%-d %b %Y"
+header_pages:
+  - about.md
