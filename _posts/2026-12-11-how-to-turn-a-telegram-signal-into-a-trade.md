@@ -2,7 +2,7 @@
 layout: post
 title: "How to Turn a Telegram Signal Into a Trade Without Over-Risking"
 description: "A step-by-step way to read a Telegram trading signal and size the position so one bad trade cannot do serious damage to your account."
-date: 2026-12-11 11:00:00 +0200
+date: 2026-12-11 08:00:00 +0200
 author: Dani Diemzy
 tags: [telegram signals, position sizing, risk management]
 ---
